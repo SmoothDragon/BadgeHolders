@@ -1,0 +1,8 @@
+[package]
+name = "badge_holders"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+flowscad = "0.1.2"
+anyhow = "1"
